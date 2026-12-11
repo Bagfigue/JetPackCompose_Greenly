@@ -42,8 +42,8 @@ e adubar cada planta com contagens regressivas em tempo real e receba lembretes 
 `local.properties` (e `.env`) estão no `.gitignore`: **a chave nunca deve ser enviada ao repositório**.
 Para entregar o projeto ao professor, envie o arquivo `local.properties` com a chave **separadamente** do código.
 
-> ⚠️ A chave é compilada dentro do app (`BuildConfig`). Isso é aceitável para um trabalho acadêmico,
-> mas um app publicado deveria chamar a API por um servidor próprio.
+> A API tem requisições diárias limitadas no plano gratuito. Para garantir, foram enviadas mais de uma. Além disso, mantive alguns dados mockados
+> para que seja possível avaliar o app caso a chave não funcione.
 
 ## Estrutura do projeto
 
@@ -124,6 +124,6 @@ textos em `sp` (acompanham o tamanho de fonte do sistema) e contraste de cores c
 - A chave da API fica no APK (ver aviso acima).
 - Os alarmes de lembrete são inexatos (o Android pode atrasar um pouco) e **não sobrevivem a reinício do aparelho**.
 - A coleção guarda **uma entrada por espécie** (não é possível ter duas "Samambaias" separadas).
-- A descrição das espécies vem em inglês (limitação da API).
+- A descrição das espécies vem em inglês (limitação da API), não consegui encontrar uma em português com os dados que precisava.
 - Detalhes de espécies de ID alto podem vir limitados no plano gratuito; o app mostra o que houver.
 - Perfil e Câmera, que aparecem no design original, **não fazem parte** desta entrega.
