@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema "da janela" (visível só até o Compose desenhar o primeiro quadro). O visual real está em ui/theme. -->
+    <style name="Theme.Greenly" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/verde_fundo</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

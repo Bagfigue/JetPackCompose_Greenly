@@ -1,0 +1,4 @@
+## Copie este arquivo para "local.properties" (que já está no .gitignore) e preencha.
+## Chave gratuita em https://perenual.com/user/developer
+## O Android Studio também adiciona sdk.dir automaticamente nesse arquivo.
+PERENUAL_API_KEY=cole_sua_chave_aqui

@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Greenly</string>
+
+    <!-- Geral -->
+    <string name="voltar">Voltar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="remover">Remover</string>
+    <string name="tentar_novamente">Tentar novamente</string>
+    <string name="carregando">Carregando…</string>
+    <string name="foto_de">Foto de %1$s</string>
+    <string name="planta_sem_foto">Planta sem foto</string>
+
+    <!-- Status -->
+    <string name="status_saudavel">Saudável</string>
+    <string name="status_atencao">Atenção</string>
+    <string name="status_critico">Crítico</string>
+
+    <!-- Minhas plantas -->
+    <string name="titulo_minhas_plantas">Minhas Plantas</string>
+    <string name="aba_minhas_plantas">Minhas plantas</string>
+    <string name="aba_locais">Locais</string>
+    <string name="adicionar_planta">Adicionar planta</string>
+    <string name="a11y_item_planta">%1$s, status %2$s, em %3$s</string>
+    <string name="a11y_abrir_detalhes">Abrir detalhes</string>
+    <string name="a11y_contador">%1$s: %2$d</string>
+    <string name="colecao_vazia_titulo">Você ainda não tem plantas</string>
+    <string name="colecao_vazia_mensagem">Toque em + para buscar uma planta e adicioná-la à sua coleção.</string>
+    <string name="colecao_erro_titulo">Não foi possível carregar suas plantas</string>
+    <string name="colecao_erro_mensagem">Ocorreu um problema ao ler os dados salvos no aparelho.</string>
+
+    <!-- Buscar planta -->
+    <string name="buscar_titulo">Encontre uma planta</string>
+    <string name="buscar_subtitulo">Pesquise uma planta para adicionar à sua coleção</string>
+    <string name="buscar_rotulo">Pesquise o nome</string>
+    <string name="buscar_placeholder">Samambaia</string>
+    <string name="buscar_dica">Nome comum ou científico, de 2 a 50 letras</string>
+    <string name="buscar_botao">Buscar</string>
+    <string name="buscar_inicial_titulo">Comece pesquisando</string>
+    <string name="buscar_inicial_mensagem">Os resultados vêm do catálogo do Perenual. A busca é feita em inglês ou pelo nome científico (ex.: fern, Monstera).</string>
+    <string name="buscar_vazio_titulo">Nenhuma planta encontrada</string>
+    <string name="buscar_vazio_mensagem">Não achamos resultados para “%1$s”. Tente outro nome ou o nome científico.</string>
+    <string name="adicionar_item">Adicionar %1$s</string>
+    <string name="ja_na_colecao">%1$s já está na sua coleção</string>
+    <string name="planta_adicionada">%1$s adicionada em %2$s</string>
+    <string name="erro_consulta_vazia">Digite o nome de uma planta</string>
+    <string name="erro_consulta_curta">Digite pelo menos 2 letras</string>
+    <string name="erro_consulta_longa">Use no máximo 50 caracteres</string>
+
+    <!-- Escolher local -->
+    <string name="escolha_local_titulo">Escolha o local da planta</string>
+    <string name="escolha_local_subtitulo">Selecione o local em que a planta se encontra</string>
+    <string name="novo_local_titulo">Outro local</string>
+    <string name="novo_local_rotulo">Nome do novo local</string>
+    <string name="novo_local_dica">De 2 a 20 caracteres, sem símbolos</string>
+    <string name="novo_local_botao">Criar e usar</string>
+    <string name="erro_local_vazio">Digite o nome do local</string>
+    <string name="erro_local_curto">Digite pelo menos 2 caracteres</string>
+    <string name="erro_local_longo">Use no máximo 20 caracteres</string>
+    <string name="erro_local_invalido">Use apenas letras, números, espaços e hífen</string>
+    <string name="erro_local_existe">Esse local já existe</string>
+
+    <!-- Detalhes -->
+    <string name="aba_visao_geral">Visão geral</string>
+    <string name="aba_sobre_planta">Sobre a planta</string>
+    <string name="proxima_rega">Próxima Rega</string>
+    <string name="proxima_adubacao">Próxima Adubação</string>
+    <string name="concluido">Concluído</string>
+    <string name="a11y_concluir_cuidado">Concluir: %1$s</string>
+    <string name="tempo_agora">Agora!</string>
+    <string name="tempo_com_dias">%1$dd %2$02dh %3$02dm %4$02ds</string>
+    <string name="tempo_sem_dias">%1$02dh %2$02dm %3$02ds</string>
+    <string name="a11y_tempo_restante">Faltam %1$s</string>
+    <string name="a11y_progresso">%1$d por cento do intervalo decorrido</string>
+    <string name="nao_adicionada_info">Adicione esta planta às suas plantas para acompanhar a rega e a adubação.</string>
+    <string name="adicionar_as_minhas_plantas">Adicionar às minhas plantas</string>
+    <string name="remover_das_minhas_plantas">Remover das minhas plantas</string>
+    <string name="confirmar_remocao_titulo">Remover planta?</string>
+    <string name="confirmar_remocao_mensagem">%1$s será removida das suas plantas e os lembretes serão cancelados.</string>
+    <string name="planta_removida">%1$s removida das suas plantas</string>
+    <string name="detalhes_erro_titulo">Não foi possível carregar a planta</string>
+
+    <!-- Lembretes -->
+    <string name="lembrete_ativar">Ativar lembrete: %1$s</string>
+    <string name="lembrete_desativar">Desativar lembrete: %1$s</string>
+    <string name="lembrete_ativado">Lembrete ativado</string>
+    <string name="lembrete_desativado">Lembrete desativado</string>
+    <string name="cuidado_concluido">Rega registrada</string>
+    <string name="adubacao_concluida">Adubação registrada</string>
+    <string name="permissao_notificacao_negada">Sem a permissão de notificações não é possível ativar o lembrete</string>
+    <string name="canal_lembretes_nome">Lembretes de cuidados</string>
+    <string name="notif_titulo_rega">Hora de regar!</string>
+    <string name="notif_texto_rega">%1$s precisa de água.</string>
+    <string name="notif_titulo_adubacao">Hora de adubar!</string>
+    <string name="notif_texto_adubacao">%1$s precisa de adubo.</string>
+    <string name="notif_acao_concluir">Concluir</string>
+
+    <!-- Sobre a planta -->
+    <string name="titulo_descricao">Descrição</string>
+    <string name="sem_descricao">Esta espécie não tem descrição disponível.</string>
+    <string name="descricao_idioma_original">Descrição no idioma original da fonte (inglês).</string>
+    <string name="titulo_detalhes">Detalhes</string>
+    <string name="titulo_similares">Plantas Similares</string>
+    <string name="similares_vazio">Nenhuma planta similar encontrada.</string>
+    <string name="similar_na_colecao">Na sua coleção</string>
+    <string name="detalhe_nome_cientifico">Nome Científico</string>
+    <string name="detalhe_familia">Família</string>
+    <string name="detalhe_origem">Origem</string>
+    <string name="detalhe_tipo">Tipo</string>
+    <string name="detalhe_porte">Porte</string>
+    <string name="detalhe_luminosidade">Luminosidade</string>
+    <string name="detalhe_rega">Rega</string>
+    <string name="detalhe_dificuldade">Dificuldade</string>
+    <string name="detalhe_toxicidade">Toxicidade</string>
+
+    <!-- Falha ao iniciar -->
+    <string name="erro_inicializacao_titulo">Não foi possível iniciar o Greenly</string>
+    <string name="erro_inicializacao_mensagem">Ocorreu um erro ao preparar o aplicativo. Se o problema continuar, envie o texto abaixo junto com o Logcat.</string>
+
+    <!-- Erros da API -->
+    <string name="erro_chave_ausente_titulo">Chave da API não configurada</string>
+    <string name="erro_chave_ausente_mensagem">Para buscar plantas online, informe PERENUAL_API_KEY no arquivo local.properties e recompile. Sua coleção continua funcionando offline.</string>
+    <string name="erro_chave_invalida_titulo">Chave da API recusada</string>
+    <string name="erro_chave_invalida_mensagem">O Perenual não aceitou a chave configurada. Confira se ela está correta e ativa.</string>
+    <string name="erro_limite_titulo">Limite diário atingido</string>
+    <string name="erro_limite_mensagem">O plano gratuito do Perenual limita as consultas por dia. Tente de novo amanhã.</string>
+    <string name="erro_conexao_titulo">Sem conexão</string>
+    <string name="erro_conexao_mensagem">Não foi possível falar com o servidor. Verifique sua internet e tente novamente.</string>
+    <string name="erro_nao_encontrado_titulo">Planta não encontrada</string>
+    <string name="erro_nao_encontrado_mensagem">Essa espécie não existe mais no catálogo.</string>
+    <string name="erro_servidor_titulo">Servidor indisponível</string>
+    <string name="erro_servidor_mensagem">O serviço está com problemas no momento. Tente novamente em instantes.</string>
+    <string name="erro_resposta_titulo">Resposta inesperada</string>
+    <string name="erro_resposta_mensagem">Recebemos dados em um formato que não conseguimos entender.</string>
+</resources>
